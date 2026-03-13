@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Portfólio - Amanda Meneses</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="shortcut icon" href="images/pinkbow.gif" type="image/x-icon">
+  </head>
+
+  <body>
+    <!-- MENU -->
+    <header>
+      <img src="images/mailb1.gif" alt="">
+
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button id="tema">☽︎</button>
+    </header>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <h1>✿ Sobre mim</h1>
+
+      <p>
+        Olá! Meu nome é Amanda Meneses e sou estudante de Análise e
+        Desenvolvimento de Sistemas, em transição de carreira para a área de
+        Tecnologia. Tenho experiência prática no desenvolvimento de aplicações
+        web utilizando React, TypeScript e Node.js, com foco em implementação de
+        funcionalidades, consumo e criação de APIs REST e integração com banco
+        de dados.
+      </p>
+
+      <p>
+        <p>Habilidades Técnicas:</p>
+        <ul>
+            <li>Front-end: React, TypeScript, JavaScript, HTML,
+        CSS, Tailwind CSS, Bootstrap, SCSS.</li>
+            <li>Back-end: Node.js, Express, APIs
+        REST, CRUD, integração com banco de dados.</li>
+            <li>Banco de Dados: MongoDB,
+        PostgreSQL, noções de SQL.</li>
+            <li>Versionamento e Ferramentas: Git, GitHub,
+        Vercel, VS Code, OpenAI.</li>
+            <li>Outros conhecimentos: Responsividade desktop
+        e mobile, consumo de APIs, organização de código, testes unitários,
+        automação com Python, linting, segurança da informação.</li>
+        </ul>
+      </p>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
+      <h1>✿ Formação</h1>
+
+      <div class="card">
+        <h3>Ensino Superior</h3>
+        <ul>
+            <li>Graduação em Análise e Desenvolvimento de Sistemas, Uninter, Teresina - PI. Período: Em andamento.</li>
+            <li>Bacharelado em Enfermagem, Universidade Federal do Piauí (UFPI), Teresina, PI. Período: Fevereiro de 2016 a junho de 2020.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Cursos</h3>
+        <ul>
+            <li>Curso JStack - Formação Full Stack JavaScript, JStack (Mateus Silva).</li>
+            <li>Curso Web Moderno, Udemy.</li>
+            <li>Boas práticas em desenvolvimento de software, Universidade Estadual de Campinas.</li>
+            <li>Excel na prática, Fundação Bradesco.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio">
+      <h1>✿ Portfólio</h1>
+
+      <div class="projetos">
+        <div class="projeto">
+          <h3>Loja de roupas</h3>
+
+          <p>Implementação de CRUD completo com integração entre front-end e back-end, criação de endpoints REST e integração com banco de dados. A loja permite explorar produtos, gerenciar carrinho, selecionar variantes e possui integração com API de pagamento (Stripe). Criei também um painel administrativo para cadastro, exclusão e gerenciamento de produtos e pedidos.</p>
+
+          <p>Link: <a href="https://loja-frontend-gamma.vercel.app/" target="_blank">Loja de roupas</a></p>
+        </div>
+
+        <div class="projeto">
+          <h3>Resumos ADS</h3>
+
+          <p>Criei esse site com o intuito de manter um repositório online dos resumos que crio enquanto estudo Análise e Desenvolvimento de Sistemas e ajudar outras pessoas que também fazem o mesmo.</p>
+
+          <p>Link: <a href="https://resumos-ads.vercel.app/" target="_blank">Resumos ADS</a></p>
+        </div>
+
+        <div class="projeto">
+          <h3>Avocode</h3>
+
+          <p>Sou a criadora do Avocode, um projeto focado no ensino de programação e tem como propósito orientar pessoas que estão iniciando no mundo da tecnologia a aprender programação. Criei esse projeto quando iniciei os estudos em tecnologia para servir como repositório dos resumos, atividades e desafios que fiz enquanto estudava de forma autodidata.</p>
+
+          <p>Link: <a href="https://amandameneseso.github.io/Avocode/" target="_blank">Avocode</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h1>✿ Contato</h1>
+
+      <form id="formulario">
+        <input type="text" id="nome" placeholder="Nome" />
+
+        <input type="email" id="email" placeholder="Email" />
+
+        <textarea id="mensagem" placeholder="Mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="resposta"></p>
+    </section>
+
+    <footer>
+      <p>© 2026 - Amanda Meneses</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
